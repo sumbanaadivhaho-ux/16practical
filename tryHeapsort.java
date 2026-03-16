@@ -35,4 +35,11 @@ public class tryHeapsort {
         }
     }
 
+    public void buildUp(Node[] X, int sizeX) {
+        for (int i = 1; i <= sizeX; i++) A[i] = X[i];
+        n = sizeX;
+        for (int i = n / 2; i > 0; i--) heapify(i);
+    }
+
+
 }
