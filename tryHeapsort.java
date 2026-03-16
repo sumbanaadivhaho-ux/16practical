@@ -50,7 +50,14 @@ public class tryHeapsort {
         }
         A[i] = N;
     }
-
-    
+    public Node[] sort(Node[] X, int sizeX) {
+        buildUp(X, sizeX);
+        for (int i = n; i > 1; i--) {
+            swap(1, i);
+            n--;
+            heapify(1);
+        }
+        return A;
+    }
 
 }
