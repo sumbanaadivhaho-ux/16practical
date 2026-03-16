@@ -41,5 +41,16 @@ public class tryHeapsort {
         for (int i = n / 2; i > 0; i--) heapify(i);
     }
 
+    public void insert(Node N) {
+        n++;
+        int i = n;
+        while (i > 1 && A[parent(i)].key.compareTo(N.key) < 0) {
+            A[i] = A[parent(i)];
+            i = parent(i);
+        }
+        A[i] = N;
+    }
+
+    
 
 }
