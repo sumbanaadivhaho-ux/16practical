@@ -23,4 +23,16 @@ public class tryHeapsort {
         A[i] = A[j];
         A[j] = temp;
     }
+
+    private void heapify(int i) {
+        int l = left(i), r = right(i), top;
+        if (l <= n && A[l].key.compareTo(A[i].key) > 0) top = l;
+        else top = i;
+        if (r <= n && A[r].key.compareTo(A[top].key) > 0) top = r;
+        if (top != i) {
+            swap(i, top);
+            heapify(top);
+        }
+    }
+
 }
